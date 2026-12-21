@@ -706,10 +706,13 @@
 				`;
 			});
 
-			// ส่วนแสดงรูปภาพ (ถ้ามี)
-			const imageHtml = qObj.image 
-				? `<div class="question-image"><img src="${qObj.image}" alt="รูปประกอบคำถาม" style="max-width: 100%; height: auto; margin: 10px 0; border-radius: 8px;"></div>` 
-				: '';
+			// ส่วนแสดงรูปภาพหรือ SVG (ถ้ามี)
+			let imageHtml = '';
+			if (qObj.svg) {
+				imageHtml = `<div class="question-image">${qObj.svg}</div>`;
+			} else if (qObj.image) {
+				imageHtml = `<div class="question-image"><img src="${qObj.image}" alt="รูปประกอบคำถาม" style="max-width: 100%; height: auto; margin: 10px 0; border-radius: 8px;"></div>`;
+			}
 
 			// 🟢 เพิ่มส่วนกระดานวาดรูปด้วยปากกา (Canvas Scratchpad)
 			const canvasNoteHtml = `
