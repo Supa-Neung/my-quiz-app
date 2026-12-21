@@ -3684,7 +3684,7 @@ const quizData = {
             ],
             ans: "80",
             explain: "ให้กมลได้ระยะทาง x, ไพรวัลย์ได้ y จะได้ x + y = 150 และ y - x = 10 บวกสมการได้ 2y = 160 → y = 80 กิโลเมตร"
-        }
+        },
         {
             q: "11. จากรูปกำหนดให้ O เป็นจุดศูนย์กลางของวงกลม BC = CD และ BÔC = 50° แล้ว BĈD เท่ากับกี่องศา",
             svg: `<svg viewBox="0 0 220 220" width="200" height="200" style="background:#fff;border:1px solid #e2e8f0;border-radius:8px;margin:8px auto;display:block;"><circle cx="110" cy="110" r="80" fill="none" stroke="#1e293b" stroke-width="2"/><circle cx="110" cy="110" r="3" fill="#1e293b"/><text x="116" y="112" font-size="13">O</text><line x1="110" y1="30" x2="110" y2="190" stroke="#1e293b" stroke-width="1.5"/><line x1="110" y1="110" x2="55" y2="168" stroke="#1e293b" stroke-width="1.5"/><line x1="110" y1="30" x2="55" y2="168" stroke="#1e293b" stroke-width="1.5"/><line x1="55" y1="168" x2="110" y2="190" stroke="#1e293b" stroke-width="1.5"/><line x1="110" y1="30" x2="165" y2="168" stroke="#1e293b" stroke-width="1.5"/><line x1="165" y1="168" x2="110" y2="190" stroke="#1e293b" stroke-width="1.5"/><text x="105" y="22" font-size="13">A</text><text x="40" y="175" font-size="13">B</text><text x="105" y="208" font-size="13">C</text><text x="172" y="175" font-size="13">D</text><text x="82" y="138" font-size="12" fill="#ef4444" font-weight="bold">50°</text></svg>`,
